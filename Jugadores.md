@@ -1,4 +1,4 @@
-El movimiento será continuo en 8 direcciones, sin aceleración.
+El movimiento será continuo en 360º, con aceleración y velocidad máxima. Tardará 300s en llegar a la velocidad máxima y 150s en pararse desde la velocidad máxima.
 
 Los jugadores podrán coger y transportar en su cabeza objetos y personajes.
 
@@ -10,7 +10,7 @@ Los jugadores solo podrán llevar una paellera, un ingrediente o un grupo de com
 
 Los jugadores podrán interactuar con los diferentes objetos de la cocina y el comedor, siempre y cuando estén lo suficientemente cerca de estos (cuando están colisionando con ellos). Se entiende que no pueden traspasar ninguno de los elementos que se explicarán a continuación. Se interactúa principalmente con el clic izquierdo del ratón.
 
-Al estar en colisión con un fogón que tenga una paella sobre él y llevar un ingrediente, si el jugador interactua con el fogón, podrá echar el ingrediente en la paella.
+Al estar en colisión con un fogón que tenga una paella sobre él y llevar un ingrediente procesado, si el jugador interactua con el fogón, podrá echar el ingrediente en la paella.
 Para procesar un ingrediente, deberá interactuar con el ingrediente, estando al lado de la tabla de procesado.
 
 Los jugadores colisionan entre ellos.

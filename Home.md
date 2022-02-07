@@ -13,7 +13,7 @@ El rol de cocinera se encarga de hacer las [paellas](https://github.com/javics20
 El rol de camarero se encarga de gestionar el comedor. Sus tareas son:
 * Gestiona la cola de clientes
 * Coger grupos de clientes y los lleva hasta las mesas o los echa por la puerta
-* Le toma los pedidos a los clientes a través de las comandas
+* Le toma los pedidos a los clientes a través de las [comandas](https://github.com/javics2002/Paella/wiki/Comandas)
 * Lleva los platos a las mesas
 * Lleva las paelleras sucias al lavavajillas
 

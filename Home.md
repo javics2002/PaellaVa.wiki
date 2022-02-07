@@ -2,7 +2,7 @@
 
 La jugabilidad se divide en jornadas: sesiones de aproximadamente 10 minutos en la que los jugadores deben acoger clientes y servirles las paellas que desean. Se considerará camarero al jugador que esté en el comedor y cocinero al jugador que esté en la [cocina](https://github.com/javics2002/Paella/wiki/Cocina). En cualquier momento pueden atravesar la puerta y ayudar al otro jugador con el otro rol.
 # Cocinera
-El rol de cocinera se encarga de hacer las paellas. Sus tareas son:
+El rol de cocinera se encarga de hacer las [paellas](https://github.com/javics2002/Paella/wiki/Paella). Sus tareas son:
 * Recoge las paelleras limpias del lavavajillas
 * Prepara paellas en los fogones
 * Recoge ingredientes de la cinta transportadora, que los genera aleatoriamente cada cierto tiempo

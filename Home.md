@@ -1,4 +1,4 @@
-[Paellas Rodríguez] es un juego cooperativo online en el que 2 jugadores deben gestionar un restaurante de paellas. Ambos se moverán por el comedor y la cocina y se tendrán que coordinar para conseguir el mejor servicio posible.
+[Paellas Rodríguez] es un juego cooperativo online en el que 2 [jugadores](https://github.com/javics2002/Paella/wiki/Jugadores) deben gestionar un restaurante de paellas. Ambos se moverán por el comedor y la cocina y se tendrán que coordinar para conseguir el mejor servicio posible.
 
 La jugabilidad se divide en jornadas: sesiones de aproximadamente 10 minutos en la que los jugadores deben acoger clientes y servirles las paellas que desean. Se considerará camarero al jugador que esté en el [comedor](https://github.com/javics2002/Paella/wiki/Comedor) y cocinero al jugador que esté en la [cocina](https://github.com/javics2002/Paella/wiki/Cocina). En cualquier momento pueden atravesar la puerta y ayudar al otro jugador con el otro rol.
 # Cocinera
